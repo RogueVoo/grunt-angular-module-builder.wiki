@@ -11,3 +11,4 @@ Once the plugin has been installed, it may be enabled inside your Gruntfile with
 ```js
 grunt.loadNpmTasks('grunt-angular-module-builder');
 ```
+Now we ready to build [target](https://github.com/RogueVoo/grunt-angular-module-builder/wiki/Getting-Started)
