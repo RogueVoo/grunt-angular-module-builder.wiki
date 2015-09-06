@@ -1,1 +1,3 @@
-Welcome to the grunt-angular-module-builder wiki!
+# grunt-angular-module-builder
+
+> Grunt task for building AngularJS modules from source
